@@ -1,0 +1,4 @@
+attrs==26.1.0
+sympy==1.14.0
+z3-solver==5.4.1.0
+shapely==2.2.0
