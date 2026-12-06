@@ -107,3 +107,11 @@ def get_rotated_90(board: StrBoard) -> StrBoard:
 
 def rotate_90_clockwise(matrix):
     return [list(row) for row in zip(*matrix[::-1])]
+
+def mirror_matrix(matrix):
+    return [list(row[::-1]) for row in matrix]
+
+
+def get_mirrored(board: StrBoard) -> StrBoard:
+    items = [list(row[::-1]) for row in board.items]
+    return StrBoard(items, len(items[0]), len(items))
